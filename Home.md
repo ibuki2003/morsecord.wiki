@@ -12,20 +12,20 @@ Welcome to the morsecord wiki!
 # 各コマンドの説明
 
 ## /cw-join
-/cw-join _cw_
+/cw-join _cw_  
 _cw_によって指定されたボイスチャンネルにMorseCordが参加します。モールス読み上げや聞き取り練習をしたいときは、はじめにこれを実行しましょう。
 以降、聞き取り練習中を除き/cw_joinを打ち込んだテキストチャンネル等の文字をモールスで読み上げるようになります。テキストチャンネルの他、ボイスチャンネルのチャットでも使うことができます。
 
 ## /cw-speed
-/cw-speed _speed_
+/cw-speed _speed_  
 モールス読み上げの速度を変更できます。
 
 ## /cw-freq
-/cw-freq _freq_
+/cw-freq _freq_  
 モールス読み上げの音の高さを変更できます。
 
 ## /cw-start-lesson
-/cw-start-lesson _min_speed_ _max_speed_ _min_freq_ _max_freq_ _probset_
+/cw-start-lesson _min_speed_ _max_speed_ _min_freq_ _max_freq_ _probset_  
 
 ## /cw-end-lesson
 レッスンを終了し、統計情報を表示します。
