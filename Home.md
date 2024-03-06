@@ -8,3 +8,20 @@ Welcome to the morsecord wiki!
 /cw_start_lessonにより、コールサイン聞き取り練習が始まります。読み上げられたコールサインをテキストチャンネルに打ち込み、正解であれば、最初に正解した人には金メダル、2番目以降に正解した人には〇のリアクションが付きます。不正解であれば×のリアクションが付きます。誰か1人以上が正解するまで同じコールサインが一定の間隔で繰り返し再生されます。正解者が現れたら、次の問題に進みます。
 
 /cw_leaveにより、ボイスチャンネルから退席します
+
+# 各コマンドの説明
+
+## /cw-join
+
+## /cw-speed
+/cw-speed _speed_
+
+## /cw-freq
+/cw-freq _freq_
+
+## /cw-start-lesson
+/cw-start-lesson _min_speed_ _maz_speed _min_freq_ _max_freq_ _probset_
+
+## /cw-end-lesson
+
+## /cw-leave
