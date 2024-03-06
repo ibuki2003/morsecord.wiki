@@ -20,7 +20,7 @@ Welcome to the morsecord wiki!
 /cw-freq _freq_
 
 ## /cw-start-lesson
-/cw-start-lesson _min_speed_ _maz_speed _min_freq_ _max_freq_ _probset_
+/cw-start-lesson _min_speed_ _max_speed_ _min_freq_ _max_freq_ _probset_
 
 ## /cw-end-lesson
 
